@@ -1,0 +1,24 @@
+{
+  "name": "projet-etudiants-blockchain",
+  "version": "1.0.0",
+  "description": "Système de gestion des étudiants sur Blockchain",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "next": "14.0.0",
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0",
+    "web3": "^4.2.0"
+  },
+  "devDependencies": {
+    "eslint": "^8.0.0",
+    "eslint-config-next": "14.0.0"
+  },
+  "engines": {
+    "node": ">=20.9.0"
+  }
+}
